@@ -1,0 +1,12 @@
+{
+  "name": "Rahul Kumar",
+  "age": 25,
+  "email": "rahul.kumar@example.com",
+  "isStudent": true,
+  "skills": ["HTML", "CSS", "JavaScript"],
+  "address": {
+    "street": "123 Main Road",
+    "city": "Delhi",
+    "pincode": "110001"
+  }
+}
